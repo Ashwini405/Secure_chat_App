@@ -1,0 +1,25 @@
+
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: Arial, sans-serif;
+  color: white;
+}
+.app {
+  width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  background: rgba(0,0,0,0.3);
+  border-radius: 16px;
+}
+input, button {
+  width: 100%;
+  margin: 6px 0;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+.chat {
+  margin-top: 10px;
+  max-height: 200px;
+  overflow-y: auto;
+}
